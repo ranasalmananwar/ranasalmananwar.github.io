@@ -307,3 +307,6 @@ nav.primary a::after{background:var(--accent)}
 button[disabled]{opacity:.7;cursor:wait}
 /* Google Scholar citation badge on publications */
 ol.pubs .meta span.cites{background:var(--accent-2);border-color:var(--accent-2);color:#fff}
+
+/* "View post" links on events */
+a.post{font-size:.8rem;font-weight:600;letter-spacing:.04em;white-space:nowrap;margin-left:4px}

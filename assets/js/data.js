@@ -18,7 +18,7 @@ window.SITE = {
 
   /* ---------- 2. HEADLINE NUMBERS (home page) ---------- */
   metrics: {
-    citations: "840+",
+    citations: "865+",
     hIndex: "14",
     articles: "28",
     impactFactorPapers: "25+",
@@ -78,6 +78,18 @@ window.SITE = {
      Categories: honours, training, conf, lead, students
      Optional crop: "top", "center", "center 30%" (which part stays visible)     */
   gallery: [
+    { file: "techminds-eval1.jpg", category: "students", caption: "Tech-Driven Minds, Future-Ready Workplaces: souvenir presented to an external evaluator, FAST School of Management, FAST-NUCES, 1 December 2026" },
+    { file: "techminds-eval2.jpg", category: "students", caption: "Tech-Driven Minds, Future-Ready Workplaces: souvenir presented to an external evaluator, FAST School of Management, FAST-NUCES, 1 December 2026" },
+    { file: "techminds-panel.jpg", category: "students", caption: "Tech-Driven Minds: student teams present to the evaluation panel, FAST-NUCES, 1 December 2026" },
+    { file: "techminds-present2.jpg", category: "students", caption: "Tech-Driven Minds: students demonstrate a people-analytics solution, FAST-NUCES, 1 December 2026" },
+    { file: "techminds-present1.jpg", category: "students", caption: "Tech-Driven Minds: real-time employee behaviour insights presented by students, FAST-NUCES, 1 December 2026" },
+    { file: "theses.jpg", category: "honours", caption: "MBA theses supervised at Indus University, Karachi (2024–2026)" },
+    { file: "poster-agp.jpg", category: "students", caption: "Strategic Management Class Poster Display: AGP vs Abbott analysis, Indus University, 20 November 2025", crop: "center 30%" },
+    { file: "poster-agp2.jpg", category: "students", caption: "Strategic Management Class Poster Display: with the AGP vs Abbott team, Indus University, November 2025", crop: "center 30%" },
+    { file: "poster-samsung.jpg", category: "students", caption: "Strategic Management Class Poster Display: Samsung vs Apple, Indus University, November 2025" },
+    { file: "poster-gulahmed.jpg", category: "students", caption: "Strategic Management Class Poster Display: Gul Ahmed vs Nishat Mills, Indus University, November 2025" },
+    { file: "poster-nfl.jpg", category: "students", caption: "Strategic Management Class Poster Display: National Foods strategic analysis reviewed by evaluators, Indus University, November 2025", crop: "center 30%" },
+    { file: "poster-judge2.jpg", category: "students", caption: "Certificate presented to an evaluator, Strategic Management Class Poster Display, Indus University, November 2025" },
     { file: "phdconv.jpg", category: "honours", caption: "PhD Gold Medal (1st Position), 10th Convocation, Sukkur IBA University, 2 March 2024" },
     { file: "medal.jpg", category: "honours", caption: "Gold Medal, PhD (Management), Sukkur IBA University", crop: "center 75%" },
     { file: "phdline.jpg", category: "honours", caption: "With university leadership and guests, 10th Convocation, Sukkur IBA University, 2024" },
@@ -105,12 +117,12 @@ window.SITE = {
     { file: "advisory1.jpg", category: "lead", caption: "7th Advisory Board (Business), Indus University" },
     { file: "advreview.jpg", category: "lead", caption: "Advisory Board's review of the Business Administration curriculum, Indus University" },
     { file: "meeting2.jpg", category: "lead", caption: "Committee review meeting, Faculty of Management Sciences" },
-    { file: "nbeac.jpg", category: "lead", caption: "Certificate presentation, Faculty of Management Sciences" },
+    { file: "nbeac.jpg", category: "students", caption: "Certificate presented to an evaluator, Strategic Management Class Poster Display, Indus University, November 2025" },
     { file: "handover1.jpg", category: "lead", caption: "Certificate presentation, Faculty of Management Sciences" },
     { file: "alsehat.jpg", category: "lead", caption: "Institutional partnership event" },
     { file: "fyp.jpg", category: "students", caption: "Final Year Project Expo, Faculty of Management Sciences, Indus University (Career Connect 2025)" },
     { file: "elp1.jpg", category: "students", caption: "Experiential Learning Projects showcase, Indus University" },
     { file: "elp2.jpg", category: "students", caption: "Evaluating Experiential Learning Projects, Indus University" },
-    { file: "shell.jpg", category: "students", caption: "Student financial performance analysis presentation" }
+    { file: "shell.jpg", category: "students", caption: "Strategic Management Class Poster Display: Shell Pakistan financial performance analysis, Indus University, November 2025" }
   ]
 };
