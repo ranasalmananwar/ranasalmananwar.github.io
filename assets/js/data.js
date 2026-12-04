@@ -78,6 +78,9 @@ window.SITE = {
      Categories: honours, training, conf, lead, students
      Optional crop: "top", "center", "center 30%" (which part stays visible)     */
   gallery: [
+    { file: "techminds-gift1.jpg", category: "students", caption: "Tech-Driven Minds: souvenir presented to an external evaluator, FAST-NUCES, 1 December 2026" },
+    { file: "techminds-gift2.jpg", category: "students", caption: "Tech-Driven Minds: souvenir presented to an external evaluator, FAST-NUCES, 1 December 2026" },
+    { file: "techminds-flyer.jpg", category: "students", caption: "Event poster: Tech-Driven Minds, Future-Ready Workplaces, FAST School of Management, 1 December 2026", crop: "top" },
     { file: "techminds-eval1.jpg", category: "students", caption: "Tech-Driven Minds, Future-Ready Workplaces: souvenir presented to an external evaluator, FAST School of Management, FAST-NUCES, 1 December 2026" },
     { file: "techminds-eval2.jpg", category: "students", caption: "Tech-Driven Minds, Future-Ready Workplaces: souvenir presented to an external evaluator, FAST School of Management, FAST-NUCES, 1 December 2026" },
     { file: "techminds-panel.jpg", category: "students", caption: "Tech-Driven Minds: student teams present to the evaluation panel, FAST-NUCES, 1 December 2026" },

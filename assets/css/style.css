@@ -310,3 +310,12 @@ ol.pubs .meta span.cites{background:var(--accent-2);border-color:var(--accent-2)
 
 /* "View post" links on events */
 a.post{font-size:.8rem;font-weight:600;letter-spacing:.04em;white-space:nowrap;margin-left:4px}
+
+/* Event highlights (Training page) */
+.events{margin-top:28px;border-top:2px solid var(--navy)}
+.event{padding:34px 0;border-bottom:1px solid var(--rule)}
+.event .d{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-ink);font-weight:600}
+.event h3{font-size:1.6rem;margin:6px 0 10px}
+.event p{max-width:900px;margin:0 0 6px}
+.ev-strip{grid-template-columns:repeat(4,1fr)!important;margin-top:20px!important;gap:12px!important}
+@media (max-width:700px){.ev-strip{grid-template-columns:repeat(2,1fr)!important}}
